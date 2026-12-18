@@ -5,8 +5,8 @@
 Septembre 2019 - Juin 2021 
 Institut Saint-Laurent Liège
 
-Windows, Windows Server, Linux, Ubuntu Server
-Dépannage et assistance sur le software et hardware
+Windows, Windows Server, Linux, Ubuntu Server;
+Dépannage et assistance sur le software et hardware;
 Installation et configuration de réseau simple
 
 Stage YumanIT (A4C)
