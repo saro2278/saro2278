@@ -1,9 +1,22 @@
 # MES EXPERIENCES
-## Safran Blades
-Marchin
 
-Août 2026 - Actuel<br>
-Cariste et opérateur qualité<br>
+<div align="center">
+
+[Accueil](README.md) •
+[Expériences](experiences.md) •
+[Formations](formations.md) •
+[Compétences](competences.md) •
+[Contact](contact.md)
+
+</div>
+
+---
+
+## Safran Blades
+
+**Cariste et opérateur qualité**<br>
+*Août 2026 - Aujourd'hui*<br>
+📍 Marchin, Belgique
 
 ## Chauraci 
 Saint-Georges-Sur-Meuse
