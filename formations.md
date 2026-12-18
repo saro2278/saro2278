@@ -1,4 +1,4 @@
-# Formations
+# FORMATIONS
 ## Bachelier en développment d'applications
 Septembre 2024 - Juin 2028<br>
 ISL Liège<br>
