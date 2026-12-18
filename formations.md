@@ -1,5 +1,5 @@
 # Formations
-## Bachelier en développment d'applications<br>
+## Bachelier en développment d'applications
 Septembre 2024 - Juin 2028<br>
 ISL Liège<br>
 
@@ -11,10 +11,8 @@ Stage (18/12/2026) -> Aucune infos actuellement<br>
 
 
 ## Brevet cariste
-Mars 2023
-
-Forem Logistic Liège
-
+Mars 2023<br>
+Forem Logistic Liège<br>
 
 Frontal, retrac, gerbeur, préparateur de commande et tridirectionnel
 
