@@ -13,7 +13,6 @@
 ---
 
 ## Safran Blades
-
 **Cariste et opérateur qualité**<br>
 *Août 2026 - Aujourd'hui*<br>
 📍 Marchin, Belgique
@@ -26,24 +25,22 @@
 
 
 ## Chauraci 
-Saint-Georges-Sur-Meuse
+**Cariste et préparateur de commandes**<br>
+*Mars 2026 - Juillet 2026*<br>
+📍 Saint-Georges-Sur-Meuse, Belgique
 
-Mars 2026 - Juillet 2026<br>
-Cariste et préparateur de commandes<br>
 
 ## Skechers EDC
-Milmort
-
-Septembre 2021 – Mars 2022<br>
-Avril 2023 – Novembre 2023<br>
-Septembre 2024 – Mars 2026<br>
-Cariste et préparateur de commandes<br>
+**Cariste et préparateur de commandes**<br>
+*Septembre 2021 – Mars 2022*<br>
+*Avril 2023 – Novembre 2023*<br>
+*Septembre 2024 – Mars 2026*<br>
+📍 Milmort, Belgique
 
 ## Bepco Parts
-Hermalle-Sous-Huy
-
-Novembre 2023 - Septembre 2024<br>
-Cariste et préparateur de commandes<br>
+**Cariste et préparateur de commandes**<br>
+*Novembre 2023 – Septembre 2024*<br>
+📍 Hermalle-Sous-Huy, Belgique
 
 ## Autres expériences
 YumanIT (Stage) - Technicien helpdesk<br>
