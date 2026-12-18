@@ -1,18 +1,11 @@
 # Formations
 ## Bachelier en développment d'applications
-Septembre 2024 - Juin 2028
-
-ISL Liège
-
-
-Bases de données
-
-Programmation en C et Java
-
-Gestion de projet
-
-
-Stage (18/12/2026) -> Aucune infos actuellement
+Septembre 2024 - Juin 2028<br>
+ISL Liège<br>
+Bases de données<br>
+Programmation en C et Java<br>
+Gestion de projet<br>
+Stage (18/12/2026) -> Aucune infos actuellement<br>
 
 
 ## Brevet cariste
