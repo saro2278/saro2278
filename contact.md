@@ -14,9 +14,9 @@
 
 
 ## Coordonnées professionnelles
-📧 **E-mail :**             (mailto:lucasmal2003@gmail.com)<br>
+📧 **E-mail :**             [adresse@email.com](mailto:lucasmal2003@gmail.com)<br>
 📱 **Téléphone :**          0476/70.49.88<br>
 📍 **Localisation :**       Liège, Belgique<br>
 
 ## Réseaux professionnels
-**Linkedin :**      link<br>
+**Linkedin :** [Consulter mon profil](https://be.linkedin.com/in/lucas-malchaire-746452159)<br>
