@@ -1,7 +1,22 @@
 # CONTACT
-Adresse mail :  lucasmal2003@gmail.com<br>
-Numéro :        0476/70.49.88<br>
-Adresse :       Rue du moulin, 3 4470 Saint-Georges-Sur-Meuse Belgique<br>
 
-Linkedin :      link<br>
+<div align="center">
 
+[Accueil](README.md) •
+[Expériences](experiences.md) •
+[Formations](formations.md) •
+[Compétences](competences.md) •
+[Contact](contact.md)
+
+</div>
+
+---
+
+
+## Coordonnées professionnelles
+📧 **E-mail :**             (mailto:lucasmal2003@gmail.com)<br>
+📱 **Téléphone :**          0476/70.49.88<br>
+📍 **Localisation :**       Liège, Belgique<br>
+
+## Réseaux professionnels
+**Linkedin :**      link<br>
