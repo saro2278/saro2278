@@ -9,8 +9,9 @@ Windows, Windows Server, Linux, Ubuntu Server
 Dépannage et assistance sur le software et hardware
 Installation et configuration de réseau simple
 
-# Stage YumanIT (A4C)
+Stage YumanIT (A4C)
 Stage en technicien helpdesk pour finaliser la formation
+
 
 # Brevet cariste
 Mars 2023
