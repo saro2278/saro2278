@@ -1,4 +1,4 @@
-# Mes expériences
+# MES EXPERIENCES
 ## Safran Blades
 Marchin
 
@@ -19,7 +19,7 @@ Avril 2023 – Novembre 2023<br>
 Septembre 2024 – Mars 2026<br>
 Cariste et préparateur de commandes<br>
 
-## BEPCO PARTS
+## Bepco Parts
 Hermalle-Sous-Huy
 
 Novembre 2023 - Septembre 2024<br>
