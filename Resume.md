@@ -16,7 +16,11 @@
 
 ## À propos de moi
 
+## Résumé de moi***
+
 ## Expériences professionnelles
+
+## Cariste & Opérateur chez Safran Blades
 
 [Consulter mes expériences →](experiences.md)
 
