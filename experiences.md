@@ -18,6 +18,13 @@
 *Août 2026 - Aujourd'hui*<br>
 📍 Marchin, Belgique
 
+**Missions principales :**
+
+- Gestion des flux logistiques internes.
+- Manutention de marchandises.
+- Contrôle qualité.
+
+
 ## Chauraci 
 Saint-Georges-Sur-Meuse
 
